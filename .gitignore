@@ -1,0 +1,6 @@
+data/clean/
+data/spatial/
+output/
+.Rhistory
+.RData
+.Rproj.user/
